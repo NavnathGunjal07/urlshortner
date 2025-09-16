@@ -1,0 +1,20 @@
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build artifacts
+dist/
+build/
+*.log
+
+# Env files
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Editor/OS stuff
+.DS_Store
+.vscode
+.idea
